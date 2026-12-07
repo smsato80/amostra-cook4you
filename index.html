@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>COOK4YOU · Comida brasileira em Chiryu · Amostra SatoTech</title>
+<meta name="description" content="Amostra de página para o COOK4YOU, restaurante brasileiro em Chiryu: jantar no salão, marmitas e delivery, com telefone, horários e endereço num lugar só.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c140e;
+  --bg2:#101c12;
+  --card:#16241a;
+  --card2:#1b2d20;
+  --cream:#f3eddc;
+  --paper:#faf6ea;
+  --ink:#1c241b;
+  --leaf:#86c06c;
+  --leaf-d:#4c7a3f;
+  --corn:#eec95c;
+  --terra:#d97b4f;
+  --mut:#a9b8a4;
+  --line:rgba(243,237,220,.14);
+  --rad:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:'Inter',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+#progresso{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--leaf),var(--corn));transform-origin:0 50%;transform:scaleX(0);z-index:60}
+.selo{background:var(--corn);color:#221d08;text-align:center;font-size:.8rem;font-weight:700;padding:.5rem 1rem;letter-spacing:.01em}
+header.site{position:sticky;top:0;z-index:50;background:rgba(12,20,14,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-family:'Fraunces',serif;font-weight:900;font-size:1.35rem;letter-spacing:.02em}
+.logo span{color:var(--leaf)}
+header.site nav{display:flex;gap:1.1rem;font-size:.9rem;font-weight:600}
+header.site nav a{text-decoration:none;color:var(--mut)}
+header.site nav a:hover{color:var(--cream)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--leaf);color:#0e1a0c;font-weight:800;text-decoration:none;padding:.85rem 1.5rem;border-radius:999px;font-size:1rem;border:0;cursor:pointer;position:relative;overflow:hidden}
+.btn.small{padding:.55rem 1.1rem;font-size:.9rem}
+.btn.ghost{background:transparent;color:var(--cream);border:1.5px solid var(--line)}
+/* Hero */
+.hero{position:relative;padding:4.2rem 0 3.4rem;background:radial-gradient(1100px 500px at 85% -10%,rgba(134,192,108,.20),transparent 60%),var(--bg)}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.kicker{color:var(--corn);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;margin-bottom:1rem}
+h1{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(2.6rem,6.2vw,4.4rem);line-height:1.02;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--leaf)}
+.hero p.lede{color:var(--mut);font-size:1.13rem;margin:1.2rem 0 1.6rem;max-width:34rem}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.chip{border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;font-size:.85rem;font-weight:600;color:var(--cream);background:rgba(255,255,255,.03)}
+.hero-fig{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.hero-fig .kb{overflow:hidden}
+.hero-fig img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1.02}
+.feixe{position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(238,201,92,.28) 50%,transparent 58%);transform:translateX(-130%);pointer-events:none}
+.hero-card{position:absolute;left:1rem;bottom:1rem;background:rgba(12,20,14,.88);border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem;font-size:.88rem;backdrop-filter:blur(4px)}
+.hero-card strong{color:var(--corn)}
+/* Marquee */
+.marquee{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:.85rem 0}
+.marquee .trilho{display:flex;gap:2.6rem;width:max-content;animation:mq 30s linear infinite;white-space:nowrap;font-family:'Fraunces',serif;font-weight:700;font-size:1.05rem}
+.marquee:hover .trilho{animation-play-state:paused}
+.marquee .trilho span{display:flex;align-items:center;gap:2.6rem}
+.marquee i{font-style:normal;color:var(--corn)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* Faixa de números */
+.numeros{background:var(--bg2);border-bottom:1px solid var(--line)}
+.numeros .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0}
+.num{text-align:center}
+.num b{font-family:'Fraunces',serif;font-size:2.1rem;font-weight:900;color:var(--cream);display:block;line-height:1.1}
+.num b i{font-style:normal;color:var(--leaf)}
+.num small{color:var(--mut);font-weight:600;font-size:.85rem}
+/* Seções */
+section{padding:4rem 0}
+h2{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.08;margin-bottom:1rem}
+.sub{color:var(--mut);max-width:44rem;margin-bottom:2rem}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.fig{border-radius:var(--rad);overflow:hidden;position:relative}
+.fig img{width:100%;height:100%;object-fit:cover}
+.fig.tall img{aspect-ratio:4/4.6}
+.fig.wide img{aspect-ratio:16/10}
+.tag{position:absolute;left:.9rem;bottom:.9rem;background:rgba(12,20,14,.85);color:var(--cream);font-size:.78rem;font-weight:700;padding:.35rem .7rem;border-radius:999px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1.4rem;transform-style:preserve-3d;will-change:transform}
+.mcard h3{font-family:'Fraunces',serif;font-size:1.25rem;margin-bottom:.5rem}
+.mcard p{color:var(--mut);font-size:.95rem}
+.mcard .hora{color:var(--corn);font-weight:800;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+/* Cardápio */
+.papel{background:var(--paper);color:var(--ink)}
+.papel .sub{color:#5a6656}
+.papel h2{color:var(--ink)}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem}
+.menu h3{font-family:'Fraunces',serif;font-size:1.3rem;border-bottom:2px solid var(--leaf);padding-bottom:.4rem;margin-bottom:1rem;color:var(--ink)}
+.item{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px dashed #ddd3b8}
+.item b{font-weight:600}
+.item .preco{font-weight:800;color:var(--leaf-d);white-space:nowrap}
+.nota{font-size:.88rem;color:#5a6656;margin-top:1.4rem;background:#f1ead2;border:1px solid #e3d9b4;border-radius:12px;padding:.9rem 1.1rem}
+/* Galeria */
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.galeria .fig img{aspect-ratio:1/1}
+/* Info */
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.info{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1.3rem 1.4rem}
+.info h3{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--corn);margin-bottom:.5rem}
+.info p{font-size:1rem}
+.info a{color:var(--leaf);font-weight:700;text-decoration:none}
+.tel-grande{font-family:'Fraunces',serif;font-size:1.7rem;font-weight:900;color:var(--cream);text-decoration:none}
+/* Fechamento */
+.fecho{background:linear-gradient(180deg,var(--bg),var(--bg2));text-align:center}
+.fecho h2{max-width:40rem;margin-inline:auto}
+.fecho p{color:var(--mut);max-width:36rem;margin:0 auto 1.8rem}
+footer{border-top:1px solid var(--line);padding:2rem 0 2.6rem;color:var(--mut);font-size:.88rem}
+footer .wrap{display:grid;gap:.6rem}
+.creditos{font-size:.8rem;opacity:.85}
+/* Efeitos: estados escondidos só com JS */
+.js [data-fx]{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js [data-fx].fx-on{opacity:1;transform:none}
+.js .split .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.12em;margin-bottom:-.12em}
+.js .split .wi{display:inline-block;transform:translateY(110%);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .split.fx-on .wi{transform:none}
+.js .curtain img{clip-path:inset(0 100% 0 0);transition:clip-path 1s cubic-bezier(.6,0,.2,1)}
+.js .curtain.fx-on img{clip-path:inset(0 0 0 0)}
+.js .kb img{animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
+.js .feixe.go{transition:transform 1.6s ease .2s;transform:translateX(130%)}
+.js .pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(134,192,108,.45)}50%{box-shadow:0 0 0 14px rgba(134,192,108,0)}}
+.fx-all [data-fx],.fx-all .split .wi{opacity:1!important;transform:none!important;transition:none!important}
+.fx-all .curtain img{clip-path:inset(0 0 0 0)!important;transition:none!important}
+@media (max-width:900px){
+  .hero .grid,.duas,.menu-grid{grid-template-columns:1fr}
+  .numeros .grid{grid-template-columns:repeat(2,1fr)}
+  .galeria{grid-template-columns:1fr 1fr}
+  .info-grid{grid-template-columns:1fr}
+  header.site nav{display:none}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .galeria{grid-template-columns:1fr}
+  section{padding:3rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div id="progresso" aria-hidden="true"></div>
+<div class="selo">Site demonstrativo criado pela SatoTech. Esta não é a página oficial da loja.</div>
+<header class="site">
+  <div class="wrap">
+    <div class="logo">COOK<span>4</span>YOU</div>
+    <nav>
+      <a href="#casa">A casa</a>
+      <a href="#cardapio">Marmitas</a>
+      <a href="#info">Endereço e horários</a>
+    </nav>
+    <a class="btn small" href="tel:+819047922281">Ligar agora</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker" data-fx>Restaurante brasileiro · Chiryu, Aichi</p>
+      <h1 data-fx>Feijoada no jantar, <em>marmita boa</em> no almoço.</h1>
+      <p class="lede" data-fx>O COOK4YOU abriu em fevereiro de 2026 em Chiryu, no terceiro andar do Hiromi Town. À noite, o salão serve comida brasileira de verdade. Durante o dia, a casa prepara marmitas e pratos saudáveis pra quem treina e pra quem trabalha na região.</p>
+      <div class="chips" data-fx>
+        <span class="chip">Abriu em 21 de fevereiro de 2026</span>
+        <span class="chip">Jantar todos os dias, 17:00 às 23:00</span>
+        <span class="chip">25 lugares no salão</span>
+      </div>
+      <div data-fx>
+        <a class="btn pulse" href="tel:+819047922281">Ligar e reservar: 090-4792-2281</a>
+        <a class="btn ghost" href="#cardapio" style="margin-left:.5rem">Ver as marmitas</a>
+      </div>
+    </div>
+    <figure class="hero-fig curtain" data-fx>
+      <div class="kb"><img src="fotos/hero-feijoada.jpg" alt="Prato de feijoada com arroz, couve e farofa servido no COOK4YOU" fetchpriority="high"></div>
+      <div class="feixe" aria-hidden="true"></div>
+      <figcaption class="hero-card">Feijoada da casa, com arroz, couve e farofa. <strong>Foto real, publicada por cliente no Tabelog.</strong></figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="trilho" id="trilho">
+    <span>Feijoada <i>◆</i> Sopa de couve <i>◆</i> Marmita de frango grelhado <i>◆</i> Açaí bowl <i>◆</i> Lasanha de berinjela <i>◆</i> Bolo de banana integral <i>◆</i> Suco detox <i>◆</i></span>
+  </div>
+</div>
+
+<div class="numeros">
+  <div class="wrap grid">
+    <div class="num" data-fx><b><span data-count="25">25</span><i> lugares</i></b><small>no salão do jantar</small></div>
+    <div class="num" data-fx><b><span data-count="30">30</span><i> pessoas</i></b><small>reserva máxima sentada</small></div>
+    <div class="num" data-fx><b><span data-count="692">692</span><i> m</i></b><small>da estação Mikawa Chiryu</small></div>
+    <div class="num" data-fx><b><span data-count="3">3</span><i>º andar</i></b><small>Hiromi Town, em Chiryu</small></div>
+  </div>
+</div>
+
+<section id="casa">
+  <div class="wrap">
+    <h2 class="split">Uma casa, dois momentos do dia</h2>
+    <p class="sub">O COOK4YOU fica no mesmo prédio da Force Gym, em Chiryu. Essa mistura explica a casa: comida brasileira com cuidado de quem pensa em proteína, verdura e comida de verdade.</p>
+    <div class="cards">
+      <article class="mcard tilt" data-fx>
+        <p class="hora">Almoço · delivery e marmitas</p>
+        <h3>COOK4YOU Healthy Food</h3>
+        <p>Marmitas e pratos saudáveis pedidos pelo Uber Eats oficial da casa: bentos com arroz integral, frango grelhado, saladas, açaí bowl e sobremesas leves. É a linha do dia a dia, pensada pra quem treina e pra quem quer comer bem no trabalho.</p>
+      </article>
+      <article class="mcard tilt" data-fx>
+        <p class="hora">Jantar · salão, 17:00 às 23:00</p>
+        <h3>Comida brasileira no salão</h3>
+        <p>À noite o salão abre com pratos brasileiros como a feijoada e a sopa de couve com baguete. Ambiente simples e espaçoso, com 25 lugares e reserva pra grupos de até 30 pessoas sentadas. Último pedido às 22:30.</p>
+      </article>
+    </div>
+    <div class="duas" style="margin-top:2.4rem">
+      <figure class="fig tall curtain" data-fx>
+        <img src="fotos/interior.jpg" alt="Interior do salão do COOK4YOU, com mesas e cadeiras" loading="lazy">
+        <span class="tag">O salão, em foto real de cliente no Tabelog</span>
+      </figure>
+      <div>
+        <h2 class="split">Sopa de couve pra fechar a noite</h2>
+        <p class="sub" style="margin-bottom:1.2rem">Entre as fotos que os clientes publicam da casa, a sopa de couve aparece junto da feijoada. Vem com baguete torrada e é um dos pratos que o pessoal fotografa no jantar.</p>
+        <p class="sub">Pelo Tabelog, a faixa de gasto no jantar fica entre ¥3.000 e ¥3.999 por pessoa. A casa aceita cartão e PayPay.</p>
+        <a class="btn" href="tel:+819047922281">Reservar pelo telefone do salão</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <figure class="fig wide curtain" data-fx>
+      <img src="fotos/sopa-couve.jpg" alt="Sopa de couve com baguete torrada servida no COOK4YOU" loading="lazy">
+      <span class="tag">Sopa de couve da casa, foto real de cliente no Tabelog</span>
+    </figure>
+  </div>
+</section>
+
+<section class="papel" id="cardapio">
+  <div class="wrap">
+    <h2 class="split">Marmitas e pratos do delivery</h2>
+    <p class="sub">Preços da página oficial da casa no Uber Eats, conferidos na montagem desta amostra. O cardápio do jantar no salão é servido na casa e pode variar.</p>
+    <div class="menu-grid">
+      <div class="menu" data-fx>
+        <h3>Marmitas (bentos)</h3>
+        <div class="item"><b>Marmita de frango e legumes cozidos com okra</b><span class="preco">¥850</span></div>
+        <div class="item"><b>Marmita de pasta integral com frango grelhado</b><span class="preco">¥1.080</span></div>
+        <div class="item"><b>Marmita saudável de hambúrguer de frango</b><span class="preco">¥1.140</span></div>
+        <div class="item"><b>Marmita de tamagoyaki de espinafre com arroz integral</b><span class="preco">¥1.210</span></div>
+        <div class="item"><b>Marmita de frango katsu com arroz integral</b><span class="preco">¥1.210</span></div>
+        <div class="item"><b>Marmita de salsicha de frango com arroz integral</b><span class="preco">¥1.550</span></div>
+        <h3 style="margin-top:1.8rem">Pratos avulsos</h3>
+        <div class="item"><b>Copo de salada</b><span class="preco">¥970</span></div>
+        <div class="item"><b>Frango e legumes cozidos, versão saudável</b><span class="preco">¥1.050</span></div>
+        <div class="item"><b>Lasanha de berinjela</b><span class="preco">¥1.080</span></div>
+        <div class="item"><b>Coxa de frango grelhada</b><span class="preco">¥1.140</span></div>
+      </div>
+      <div class="menu" data-fx>
+        <h3>Sobremesas e bebidas da linha saudável</h3>
+        <div class="item"><b>Bolo de banana integral</b><span class="preco">¥540</span></div>
+        <div class="item"><b>Bolo de cenoura com whey protein, sabor chocolate</b><span class="preco">¥600</span></div>
+        <div class="item"><b>Suco detox</b><span class="preco">¥650</span></div>
+        <div class="item"><b>Açaí bowl</b><span class="preco">¥1.010</span></div>
+        <div class="nota"><strong>Dois telefones, sem confusão:</strong> reserva e salão no <strong>090-4792-2281</strong>. Pedidos e marmitas no <strong>090-1744-1843</strong>, o número que a casa divulga no Uber Eats e no Instagram. Essa linha é compartilhada com a Force Gym, do mesmo grupo.</div>
+        <div class="nota" style="margin-top:.9rem">No salão, o jantar funciona todos os dias das 17:00 às 23:00, com último pedido às 22:30, segundo a ficha que a própria casa atualiza no Tabelog.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="split">Direto da mesa dos clientes</h2>
+    <p class="sub">As fotos abaixo são reais, publicadas por clientes da casa no Tabelog. Nada aqui é foto de banco de imagem.</p>
+    <div class="galeria">
+      <figure class="fig tilt curtain" data-fx><img src="fotos/galeria-feijoada.jpg" alt="Colher com feijoada do COOK4YOU" loading="lazy"></figure>
+      <figure class="fig tilt curtain" data-fx><img src="fotos/galeria-couve-farofa.jpg" alt="Couve refogada e farofa do prato de feijoada" loading="lazy"></figure>
+      <figure class="fig tilt curtain" data-fx><img src="fotos/galeria-baguete.jpg" alt="Baguete torrada que acompanha a sopa de couve" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="info" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="split">Endereço, horários e reserva</h2>
+    <p class="sub">Tudo num lugar só, pra ninguém precisar caçar a casa em três plataformas diferentes.</p>
+    <div class="duas">
+      <div class="info-grid" style="grid-template-columns:1fr">
+        <div class="info" data-fx>
+          <h3>Telefone do salão e reservas</h3>
+          <p><a class="tel-grande" href="tel:+819047922281">090-4792-2281</a></p>
+          <p style="color:var(--mut)">Pedidos e marmitas: 090-1744-1843</p>
+        </div>
+        <div class="info" data-fx>
+          <h3>Endereço</h3>
+          <p>〒472-0044 Aichi, Chiryu, Hiromi 2-63, Hiromi Town 3F</p>
+          <p style="color:var(--mut)">A 692 m da estação Mikawa Chiryu. O restaurante fica no 3º andar do prédio, junto da Force Gym.</p>
+        </div>
+        <div class="info" data-fx>
+          <h3>Horário do jantar</h3>
+          <p>Todos os dias, 17:00 às 23:00</p>
+          <p style="color:var(--mut)">Último pedido às 22:30. Marmitas e delivery seguem a página da casa no Uber Eats.</p>
+        </div>
+        <div class="info" data-fx>
+          <h3>Pagamento e estrutura</h3>
+          <p>Cartão e PayPay aceitos</p>
+          <p style="color:var(--mut)">25 lugares, reserva de até 30 pessoas sentadas e salão disponível pra reserva de grupo. Instagram da casa: <a href="https://www.instagram.com/cook4you.jp/" target="_blank" rel="noopener">@cook4you.jp</a></p>
+        </div>
+      </div>
+      <figure class="fig tall curtain" data-fx>
+        <img src="fotos/fachada.jpg" alt="Prédio do Hiromi Town à noite, onde fica o COOK4YOU no terceiro andar" loading="lazy">
+        <span class="tag">O prédio em Chiryu, foto real de cliente no Tabelog</span>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="fecho">
+  <div class="wrap">
+    <h2 class="split">Bateu a fome? Liga pra casa.</h2>
+    <p>Reserva de mesa, grupo e encomenda começam por uma ligação pro telefone do salão. Simples assim.</p>
+    <a class="btn pulse" href="tel:+819047922281" style="font-size:1.1rem;padding:1rem 1.9rem">090-4792-2281</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:var(--cream)">COOK4YOU</strong> · Comida brasileira, café e marmitas em Chiryu, Aichi.</p>
+    <p class="creditos">Fotos desta página: fotos reais da casa e dos pratos, publicadas por clientes no Tabelog. Cardápio de marmitas e preços: página oficial da casa no Uber Eats. Horários, endereço e estrutura: ficha que a própria casa publica no Tabelog.</p>
+    <p class="creditos">Site demonstrativo criado pela SatoTech. Esta não é a página oficial da loja.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  document.documentElement.classList.add("js");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* Marquee: duplica o trilho pra loop contínuo */
+  var trilho = document.getElementById("trilho");
+  if (trilho) { var clone = trilho.children[0].cloneNode(true); clone.setAttribute("aria-hidden","true"); trilho.appendChild(clone); }
+  /* Split reveal: quebra títulos em palavras com máscara */
+  document.querySelectorAll(".split").forEach(function(h){
+    var palavras = h.textContent.trim().split(/\s+/);
+    h.setAttribute("aria-label", h.textContent.trim());
+    h.innerHTML = palavras.map(function(p,i){
+      return '<span class="w" aria-hidden="true"><span class="wi" style="transition-delay:'+(i*55)+'ms">'+p+'</span></span>';
+    }).join(" ");
+    h.classList.add("fx");
+    h.setAttribute("data-fx","");
+  });
+  /* Progresso de leitura */
+  var prog = document.getElementById("progresso");
+  function progresso(){
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var y = window.scrollY || 0;
+    prog.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
+  }
+  var ticking = false;
+  window.addEventListener("scroll", function(){
+    if (!ticking) { ticking = true; requestAnimationFrame(function(){ progresso(); ticking = false; }); }
+  }, {passive:true});
+  progresso();
+  /* Reveal + cortina */
+  var alvos = document.querySelectorAll("[data-fx], .curtain");
+  function revelar(el){ el.classList.add("fx-on"); }
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { revelar(e.target); io.unobserve(e.target); } });
+    }, {threshold: 0});
+    alvos.forEach(function(el){ io.observe(el); });
+  } else {
+    alvos.forEach(revelar);
+  }
+  function varredura(){ alvos.forEach(function(el){
+    var r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) revelar(el);
+  }); }
+  varredura();
+  window.addEventListener("load", varredura);
+  setTimeout(varredura, 1800);
+  setTimeout(varredura, 4000);
+  /* Feixe de luz do hero */
+  setTimeout(function(){
+    var f = document.querySelector(".feixe");
+    if (f && !reduce) f.classList.add("go");
+  }, 1000);
+  /* Contadores: terminam no valor exato do texto */
+  function contar(el){
+    var alvo = parseInt(el.getAttribute("data-count"), 10);
+    if (isNaN(alvo)) return;
+    if (reduce) { el.textContent = alvo; return; }
+    var ini = null, dur = 1200;
+    function passo(ts){
+      if (!ini) ini = ts;
+      var p = Math.min(1, (ts - ini) / dur);
+      el.textContent = Math.round(alvo * (0.2 + 0.8 * p) * (p === 1 ? 1 : 1));
+      if (p < 1) requestAnimationFrame(passo); else el.textContent = alvo;
+    }
+    requestAnimationFrame(passo);
+  }
+  var contados = new WeakSet();
+  function varrerContadores(){
+    document.querySelectorAll("[data-count]").forEach(function(el){
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0 && !contados.has(el)) { contados.add(el); contar(el); }
+    });
+  }
+  window.addEventListener("scroll", varrerContadores, {passive:true});
+  varrerContadores();
+  /* Tilt 3D com brilho que segue o mouse (só mouse, sem toque) */
+  if (window.matchMedia("(pointer: fine)").matches && !reduce) {
+    document.querySelectorAll(".tilt").forEach(function(card){
+      card.addEventListener("mousemove", function(ev){
+        var r = card.getBoundingClientRect();
+        var x = (ev.clientX - r.left) / r.width - 0.5;
+        var y = (ev.clientY - r.top) / r.height - 0.5;
+        card.style.transform = "perspective(800px) rotateY(" + (x * 7).toFixed(2) + "deg) rotateX(" + (-y * 7).toFixed(2) + "deg)";
+        card.style.backgroundImage = "radial-gradient(420px circle at " + ((x + 0.5) * 100) + "% " + ((y + 0.5) * 100) + "%, rgba(238,201,92,.13), transparent 60%)";
+      });
+      card.addEventListener("mouseleave", function(){
+        card.style.transform = "";
+        card.style.backgroundImage = "";
+      });
+    });
+  }
+  /* Rede final: nada fica escondido */
+  setTimeout(function(){
+    document.documentElement.classList.add("fx-all");
+    alvos.forEach(revelar);
+    document.querySelectorAll("[data-count]").forEach(function(el){ el.textContent = el.getAttribute("data-count"); });
+  }, 7000);
+})();
+</script>
+</body>
+</html>
